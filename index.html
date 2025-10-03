@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectors and Combination</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navigation">
+
+        <div class="sp-1">
+            <span>Action</span>
+        </div>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+                <div class="dropdown">
+                    <li class="dropbtn"><a href="">Dropdown ^</a></li>
+                    <div class="dropdown-content">
+                        <a href="#">Menu 1</a>
+                        <!-- <a href="#">Menu 2</a> -->
+                        
+                        <div class="Dropdown">
+                            <li class="Dropbtn">Menu 2</li>
+                            <div class="Dropdown-content">
+                                <a href="#">Sub Menu One</a>
+                                <a href="#">Sub Menu Two</a>
+                                <a href="#">Sub Menu Three</a>
+                            </div>
+                        </div>
+                        
+                        <a href="#">Menu 3</a>
+                    </div>
+                </div>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+
+        </nav>
+
+
+        <div class="home">
+            <h1>New template Boostrap Five</h1>
+            <p>A free template by Colorlib</p>
+            <button>Read more</button>
+        </div>
+
+
+    </header>
+            
+            <!-- <div class="img-home" style="background-image: url('https://preview.colorlib.com/theme/action/images/bg_hero.jpg.webp');"></div> -->
+
+    <section>
+
+        <div class="event">
+
+            <div class="con">
+                
+                <span>Don't wait</span>
+                <h1>Event Countdown</h1>
+                <p>We are sorry, Event ended!</p>
+                <button>get started</button>
+
+            </div>
+
+        </div>
+        
+    </section>
+
+    <section>
+
+        <div class="service">
+
+            <span>services</span>
+            <h1>Our Services</h1>
+
+            <div class="boxes">
+
+                <div class="box">
+                    <svg width="40px" height="40px" viewBox="0 0 16 16" class="bi bi-camera" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" d="M15 12V6a1 1 0 0 0-1-1h-1.172a3 3 0 0 1-2.12-.879l-.83-.828A1 1 0 0 0 9.173 3H6.828a1 1 0 0 0-.707.293l-.828.828A3 3 0 0 1 3.172 5H2a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1zM2 4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1.172a2 2 0 0 1-1.414-.586l-.828-.828A2 2 0 0 0 9.172 2H6.828a2 2 0 0 0-1.414.586l-.828.828A2 2 0 0 1 3.172 4H2z"></path>
+                        <path fill-rule="evenodd" d="M8 11a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zm0 1a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"></path>
+                        <path d="M3 6.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0z"></path>
+                    </svg>
+                    <h2>Photography</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti reprehenderit id aliquid blanditiis quos cum non vitae fugit, ipsa numquam.</p>
+                </div>
+
+                <div class="box">
+                    <svg width="40px" height="40px" viewBox="0 0 16 16" class="bi bi-gear" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" d="M8.837 1.626c-.246-.835-1.428-.835-1.674 0l-.094.319A1.873 1.873 0 0 1 4.377 3.06l-.292-.16c-.764-.415-1.6.42-1.184 1.185l.159.292a1.873 1.873 0 0 1-1.115 2.692l-.319.094c-.835.246-.835 1.428 0 1.674l.319.094a1.873 1.873 0 0 1 1.115 2.693l-.16.291c-.415.764.42 1.6 1.185 1.184l.292-.159a1.873 1.873 0 0 1 2.692 1.116l.094.318c.246.835 1.428.835 1.674 0l.094-.319a1.873 1.873 0 0 1 2.693-1.115l.291.16c.764.415 1.6-.42 1.184-1.185l-.159-.291a1.873 1.873 0 0 1 1.116-2.693l.318-.094c.835-.246.835-1.428 0-1.674l-.319-.094a1.873 1.873 0 0 1-1.115-2.692l.16-.292c.415-.764-.42-1.6-1.185-1.184l-.291.159A1.873 1.873 0 0 1 8.93 1.945l-.094-.319zm-2.633-.283c.527-1.79 3.065-1.79 3.592 0l.094.319a.873.873 0 0 0 1.255.52l.292-.16c1.64-.892 3.434.901 2.54 2.541l-.159.292a.873.873 0 0 0 .52 1.255l.319.094c1.79.527 1.79 3.065 0 3.592l-.319.094a.873.873 0 0 0-.52 1.255l.16.292c.893 1.64-.902 3.434-2.541 2.54l-.292-.159a.873.873 0 0 0-1.255.52l-.094.319c-.527 1.79-3.065 1.79-3.592 0l-.094-.319a.873.873 0 0 0-1.255-.52l-.292.16c-1.64.893-3.433-.902-2.54-2.541l.159-.292a.873.873 0 0 0-.52-1.255l-.319-.094c-1.79-.527-1.79-3.065 0-3.592l.319-.094a.873.873 0 0 0 .52-1.255l-.16-.292c-.892-1.64.902-3.433 2.541-2.54l.292.159a.873.873 0 0 0 1.255-.52l.094-.319z"></path>
+                        <path fill-rule="evenodd" d="M8 5.754a2.246 2.246 0 1 0 0 4.492 2.246 2.246 0 0 0 0-4.492zM4.754 8a3.246 3.246 0 1 1 6.492 0 3.246 3.246 0 0 1-6.492 0z"></path>
+                    </svg>
+                    <h2>Settings</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita est odit, iste aliquam quibusdam. Repellendus fuga eligendi temporibus quam facilis.</p>
+                </div>
+
+                <div class="box">
+                    <svg width="40px" height="40px" viewBox="0 0 17 16" class="bi bi-image" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" d="M14.002 2h-12a1 1 0 0 0-1 1v9l2.646-2.354a.5.5 0 0 1 .63-.062l2.66 1.773 3.71-3.71a.5.5 0 0 1 .577-.094L15.002 9.5V3a1 1 0 0 0-1-1zm-12-1a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2h-12zm4 4.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z"></path>
+                    </svg>
+                    <h2>Images</h2>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores enim a necessitatibus nulla veritatis soluta dolorem incidunt doloremque ducimus. Labore.</p>
+                </div>
+
+                <div class="box">
+                    <svg width="40px" height="40px" viewBox="0 0 16 16" class="bi bi-layers" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" d="M3.188 8L.264 9.559a.5.5 0 0 0 0 .882l7.5 4a.5.5 0 0 0 .47 0l7.5-4a.5.5 0 0 0 0-.882L12.813 8l-1.063.567L14.438 10 8 13.433 1.562 10 4.25 8.567 3.187 8z"></path>
+                        <path fill-rule="evenodd" d="M7.765 1.559a.5.5 0 0 1 .47 0l7.5 4a.5.5 0 0 1 0 .882l-7.5 4a.5.5 0 0 1-.47 0l-7.5-4a.5.5 0 0 1 0-.882l7.5-4zM1.563 6L8 9.433 14.438 6 8 2.567 1.562 6z"></path>
+                    </svg>
+                    <h2>Layered</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt iusto eum eligendi, vitae exercitationem architecto sapiente ipsa maxime quisquam debitis!</p>
+                </div>
+    
+            </div>
+        </div>
+
+    </section>
+
+    <section>
+
+        <div class="about">
+
+            <div class="about-con">
+
+                <div class="about-c">
+                    <span>Who we are</span>
+                    <h1>About us</h1>
+                    <p>Lorem ipsum dolor sit, amet, consectetur adipisicing elit. Inventore velit dolores possimus, et aliquam aliquid quibusdam, magnam hic recusandae, voluptatibus nihil architecto quo optio fuga, doloribus soluta eius qui voluptatum?</p>
+        
+                    <p>Quibusdam, hic. Corporis nisi, non nam totam velit accusantium maxime, nulla tenetur iure quia ipsum ullam tempora, fugit culpa architecto, esse sequi! Cumque deserunt, delectus doloremque sapiente repellat non sunt.</p>
+        
+                    <Button>Get started</Button>
+                </div>
+            </div>
+
+            <img src="https://preview.colorlib.com/theme/action/images/image_big_2.jpg.webp" alt="None">
+        </div>
+    </section>
+
+    <section>
+
+        <div class="price">
+
+            <h3>Prices for everyone</h3>
+            <h1>Pricing</h1>
+
+            <div class="boxes-b">
+
+                <div class="box-b">
+                    <h2>Starter</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit hic quaerat.</p>
+                    <div class="line"></div>
+                    <p class="pri">$ <b>49</b>.99</p>
+                    <a class="pric">Buy</a>
+                </div>
+                <div class="box-b basic" style="height: 440px;">
+                    <div class="c" style="padding-top: 24px;">
+                        <h2>Basic</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit hic quaerat.</p>
+                        <div class="line"></div>
+                        <p class="pri">$ <b>199</b>.99</p>
+                        <a class="pric">Buy</a>
+                    </div>
+                </div>
+                <div class="box-b">
+                    <h2>Premium</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit hic quaerat.</p>
+                    <div class="line"></div>
+                    <p class="pri">$ <b>975</b>.99</p>
+                    <a class="pric">Buy</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <div class="features">
+
+            <div class="fea">
+                <span>Features</span>
+                <h1>More Features</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit hic quaerat.</p>
+            </div>
+
+            <div class="boxes-f">
+                <div class="box-f">
+                    <h2>Creative</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita est odit, iste aliquam quibusdam. Repellendus fuga eligendi temporibus quam facilis.</p>
+                </div>
+                <div class="box-f">
+                    <h2>Design</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita est odit, iste aliquam quibusdam. Repellendus fuga eligendi temporibus quam facilis.</p>
+                </div>
+                <div class="box-f">
+                    <h2>Development</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita est odit, iste aliquam quibusdam. Repellendus fuga eligendi temporibus quam facilis.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="people">
+
+            <div class="con-peo">
+                <span>Testimonials</span>
+                <h1>People Says...</h1>
+                <p>Lorem ipsum dolor sit, amet consectetur, adipisicing elit. Illo fugit dolorum ipsum, harum officia amet sunt voluptatibus quod doloribus molestiae optio molestias, pariatur distinctio et corporis. Eligendi quo et rerum excepturi tempore sapiente id provident cumque est voluptate, culpa dolorem!</p>
+            </div>
+
+            <div class="people-re">
+                <img src="https://preview.colorlib.com/theme/action/images/person_sq_1.jpg.webp" alt="None">
+                <h3>Jessica Smith</h3>
+                <span>Product Marketer @Google</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <div class="team">
+
+            <span class="team-s">Team</span>
+            <h1>Meet our team</h1>
+
+            <div class="team-img">
+
+                <div class="img-1">
+                    <img src="https://preview.colorlib.com/theme/action/images/person_1.jpg.webp" alt="None">
+                    <h2>Jessica Green</h2>
+                    <p class="img-s">CEO, Co-Founder</p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit voluptatibus numquam delectus ab, error ratione, tempore, illum architecto nam odit repellat ut sit consequatur, libero fuga laudantium quis unde! Aspernatur blanditiis odio hic magnam totam, laborum et quas laudantium, recusandae perferendis saepe eum porro ipsam omnis vel sunt aperiam, accusamus!</p>
+                    <button>read bio</button>
+                </div>
+
+                <div class="img-2">
+                    <img src="https://preview.colorlib.com/theme/action/images/person_2.jpg.webp" alt="None">
+                    <h2>Jon Gold</h2>
+                    <p class="img-s">CTO, Co-Founder</p>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Praesentium quasi consequatur quae totam voluptatem aperiam impedit sapiente rem facilis deserunt laboriosam ab reiciendis quis accusamus, at vitae illo recusandae doloremque soluta tempore assumenda sit. Hic rem, error minus, voluptates nam tempora molestias dolore sed distinctio nihil dolores dolorem asperiores. Ex!</p>
+                    <button>read bio</button>
+                </div>
+    
+            </div>
+
+        </div>
+
+        <div class="black"></div>
+
+    </section>
+
+    <section>
+
+        <div class="sub">
+
+            <h1>Subscribe to Newsletter</h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Qui, exercitationem!</p>
+
+            <div class="inp">
+
+                <input type="text" placeholder="Your name">
+                <input type="email" name="email" placeholder="Your email">
+                <a href="#">Subscribe</a>
+
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+
+        <div class="icon">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+            <i class="fa-brands fa-dribbble"></i>   
+        </div>
+
+        <p>Copyright ©2024 All rights reserved | This template is made with <i class="fa-solid fa-heart"></i>  by <span>Colorlib</span></p>
+        
+    </footer>
+    
+</body>
+</html>
